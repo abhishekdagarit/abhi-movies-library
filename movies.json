@@ -8399,5 +8399,177 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/yUSL24kpHc9Nls4Pohia4shgcIM.jpg",
     "review": ""
+  },
+  {
+    "id": "cross-2024",
+    "title": "Cross",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2024",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+    "review": ""
+  },
+  {
+    "id": "the-terminal-list",
+    "title": "The Terminal List",
+    "type": "series",
+    "genre": "Action",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2022",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+    "review": ""
+  },
+  {
+    "id": "c-u-soon",
+    "title": "C U Soon",
+    "type": "movie",
+    "genre": "Thriller",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "status": "to-watch",
+    "year": "2020",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/or5qouMAtv86TMeSgHpMGMWG4IN.jpg",
+    "review": ""
+  },
+  {
+    "id": "boong",
+    "title": "Boong",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "status": "to-watch",
+    "year": "2024",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/cWApyVKSEQkpLDxBpU5XrfCoUB1.jpg",
+    "review": ""
+  },
+  {
+    "id": "eternal-sunshine-of-the-spotless-mind",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "type": "movie",
+    "genre": "Romance",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "status": "to-watch",
+    "year": "2004",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+    "review": ""
+  },
+  {
+    "id": "hu-tu-tu",
+    "title": "Hu Tu Tu",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "1999",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/tfhC2EYKxfXdJKk00fsUElImnl9.jpg",
+    "review": ""
+  },
+  {
+    "id": "dark",
+    "title": "Dark",
+    "type": "series",
+    "genre": "Sci-Fi",
+    "genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2017",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+    "review": ""
+  },
+  {
+    "id": "1899",
+    "title": "1899",
+    "type": "series",
+    "genre": "Mystery",
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2022",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
+    "review": ""
+  },
+  {
+    "id": "sonnental",
+    "title": "Sonnental",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Mystery"
+    ],
+    "status": "to-watch",
+    "year": "2027",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/wdPen9M2occDsszYtPUa9b6UMuZ.jpg",
+    "review": ""
+  },
+  {
+    "id": "bridged",
+    "title": "Bridged",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "status": "to-watch",
+    "year": "2026",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/fYoyw2Yr2YC3xXewYyTYpdNpCPC.jpg",
+    "review": ""
+  },
+  {
+    "id": "laali",
+    "title": "Laali",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2021",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/lL2it3WldYQOoDaQBDm5qTH0afJ.jpg",
+    "review": ""
   }
 ]
