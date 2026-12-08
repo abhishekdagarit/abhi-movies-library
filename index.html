@@ -705,6 +705,8 @@
       .movie-card { padding: 7px; }
     }
     .filters { grid-template-columns: minmax(170px, 1fr) auto minmax(110px, auto) auto auto auto; }
+    .filters > .sort-select { grid-column: auto; grid-row: auto; }
+    .filters > .filter-group[aria-label="Filter by Hall of Fame"] { grid-column: 1 / span 2; justify-self: start; }
     @media (max-width: 1100px) {
       .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .search-wrap { grid-column: 1 / -1; }
@@ -714,11 +716,13 @@
       .filters > .filter-group[aria-label="Filter by collection"] { grid-column: 2; grid-row: 3; }
       .filters > .filter-group[aria-label="Filter by Hall of Fame"] { grid-column: 1 / -1; grid-row: 4; }
       .genre-select { min-width: 0; }
+      .filters > .sort-select { grid-column: 1; grid-row: 5; }
     }
     @media (max-width: 560px) {
       .filters > .genre-select, .filters > .filter-group[aria-label="Filter by collection"] { grid-column: 1 / -1; }
       .filters > .filter-group[aria-label="Filter by collection"] { grid-row: 4; }
       .filters > .filter-group[aria-label="Filter by Hall of Fame"] { grid-row: 5; }
+      .filters > .sort-select { grid-column: 1 / -1; grid-row: 6; }
     }
     /* Hall of Fame spotlight: a calm, softly blurred wall of posters behind the glass card. */
     .intro { overflow: hidden; }
@@ -781,6 +785,10 @@
       <select id="genre-filter" class="genre-select" aria-label="Filter by genre">
         <option value="all">All genres</option>
       </select>
+      <select id="sort-order" class="genre-select sort-select" aria-label="Sort by order added">
+        <option value="oldest">Oldest added first</option>
+        <option value="newest">Newest added first</option>
+      </select>
       <div class="filter-group" aria-label="Filter by collection">
         <button class="filter-button" type="button" data-owned="all" aria-pressed="true">All</button>
         <button class="filter-button" type="button" data-owned="yes" aria-pressed="false">In collection</button>
@@ -821,7 +829,7 @@
   <script>
     (() => {
       // Movie and series records live in movies.json for easy offline editing.
-      const state = { items: [], type: 'all', status: 'all', genre: 'all', owned: 'all', query: '', hallOfFameOnly: false, likedOnly: false, sceneLikedOnly: false };
+      const state = { items: [], type: 'all', status: 'all', genre: 'all', owned: 'all', sort: 'oldest', query: '', hallOfFameOnly: false, likedOnly: false, sceneLikedOnly: false };
       const statusLabels = { 'to-watch': 'To check out', 'in-progress': 'Yet to finish', watched: 'Watched' };
       const $ = (selector, root = document) => root.querySelector(selector);
       const grid = $('#movie-grid');
@@ -878,8 +886,9 @@
           state.items = collection.filter(item =>
             item && typeof item.id === 'string' && typeof item.title === 'string' &&
             ['movie', 'series'].includes(item.type) && ['watched', 'to-watch', 'in-progress'].includes(statusOverrides[item.id] || item.status)
-          ).map(item => ({
+          ).map((item, index) => ({
             ...item,
+            _order: index,
             status: ['watched', 'to-watch', 'in-progress'].includes(statusOverrides[item.id]) ? statusOverrides[item.id] : item.status
           }));
           spotlightItems = pickHallOfFame();
@@ -984,7 +993,7 @@
           const searchable = `${item.title} ${genresOf(item).join(' ')} ${item.year || ''} ${item.review || ''}`.toLocaleLowerCase();
           const matchesQuery = terms.every(term => searchable.includes(term));
           return matchesType && matchesStatus && matchesGenre && matchesOwned && matchesHallOfFame && matchesLiked && matchesSceneLiked && matchesQuery;
-        });
+        }).sort((a, b) => state.sort === 'newest' ? b._order - a._order : a._order - b._order);
       }
 
       function pickHallOfFame() {
@@ -1243,6 +1252,7 @@
         render();
       });
       $('#genre-filter').addEventListener('change', event => { state.genre = event.target.value; render(); });
+      $('#sort-order').addEventListener('change', event => { state.sort = event.target.value; render(); });
       document.querySelectorAll('[data-owned]').forEach(button => button.addEventListener('click', () => {
         state.owned = button.dataset.owned;
         document.querySelectorAll('[data-owned]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
