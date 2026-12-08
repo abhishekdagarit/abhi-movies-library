@@ -14,7 +14,8 @@
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
     "review": "Sample review: A huge, emotional science-fiction story with striking cosmic imagery. Its ideas about time, family, and survival make it memorable long after the credits.",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "inception",
@@ -30,7 +31,8 @@
     "year": "2010",
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
-    "review": "Sample review: A sleek, inventive heist that turns dream logic into a playground. The layered structure rewards attention, while the action keeps the ideas moving."
+    "review": "Sample review: A sleek, inventive heist that turns dream logic into a playground. The layered structure rewards attention, while the action keeps the ideas moving.",
+    "liked": true
   },
   {
     "id": "the-dark-knight",
@@ -46,7 +48,8 @@
     "year": "2008",
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-    "review": "Sample review: A tense crime saga with a commanding villain and difficult moral choices. The grounded city, sharp pacing, and escalating stakes make it a standout."
+    "review": "Sample review: A tense crime saga with a commanding villain and difficult moral choices. The grounded city, sharp pacing, and escalating stakes make it a standout.",
+    "liked": true
   },
   {
     "id": "breaking-bad",
@@ -78,7 +81,8 @@
     "year": "2016",
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
-    "review": "Sample review: A warm ensemble adventure with eerie mysteries, memorable friendships, and a nostalgic supernatural atmosphere. The characters are the heart of it."
+    "review": "Sample review: A warm ensemble adventure with eerie mysteries, memorable friendships, and a nostalgic supernatural atmosphere. The characters are the heart of it.",
+    "liked": true
   },
   {
     "id": "the-last-of-us",
@@ -126,7 +130,8 @@
     "year": "2010",
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
-    "review": "Sample review: A brisk, clever modern take on classic mysteries. The central partnership and sharp cases make the episodes especially easy to revisit."
+    "review": "Sample review: A brisk, clever modern take on classic mysteries. The central partnership and sharp cases make the episodes especially easy to revisit.",
+    "liked": true
   },
   {
     "id": "the-edge-of-seventeen",
@@ -157,7 +162,8 @@
     "year": "2007",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eKqfRSf0DZ0Qey1f9ZHuZfsmXVR.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "tallulah",
@@ -202,7 +208,8 @@
     "year": "1999",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/iEmTwOkUaLziMQCUZii5wPQBIAO.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "we-live-in-time",
@@ -233,7 +240,8 @@
     "year": "2008",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-twilight-saga-new-moon",
@@ -688,7 +696,8 @@
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/qmSpHC0CSNyNll9WhlwWYuwoQ28.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "baghead-2023",
@@ -702,7 +711,8 @@
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "frankie-and-johnny-1991",
@@ -951,7 +961,8 @@
     "year": "2001",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "burnt",
@@ -1079,7 +1090,8 @@
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
-    "review": "Liked it because of the first scene, the girl in the yellow dress"
+    "review": "Liked it because of the first scene, the girl in the yellow dress",
+    "liked": true
   },
   {
     "id": "perfect-days",
@@ -1141,7 +1153,8 @@
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/5qHoazZiaLe7oFBok7XlUhg96f2.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-prodigy-2019",
@@ -1237,7 +1250,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/scVEaJEwP8zUix8vgmMoJJ9Nq0w.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "bicentennial-man",
@@ -1252,7 +1266,8 @@
     "year": "1999",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wrs23eO0VEWwOQpXoOasMnlW9Y4.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "fight-club",
@@ -1374,7 +1389,8 @@
     "year": "2021",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/xAYGdGBGptNkisXRpmhZSry6SPF.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "house-md",
@@ -1958,7 +1974,8 @@
     "year": "1997",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "monkey-man",
@@ -2082,7 +2099,8 @@
     "year": "1987",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/2tQYq9ntzn2dEwDIGLBSipYPenv.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-wolf-of-wall-street",
@@ -2098,7 +2116,8 @@
     "year": "2013",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "american-sweatshop",
@@ -2189,7 +2208,8 @@
     "year": "2009",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/qqaFufeLEXKu3trjspBH57usnny.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "revenge-2011",
@@ -2267,7 +2287,8 @@
     "year": "2000",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "3096-days",
@@ -2314,7 +2335,8 @@
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ptfvQlqe2xJiMSewSj52qAVq5z0.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "flamin-hot",
@@ -2329,7 +2351,8 @@
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/a7KyFMPXj0iY4EoLq1PIGU1WJPw.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "sirens-2025",
@@ -2501,7 +2524,8 @@
     "year": "2011",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "carlitos-way",
@@ -2549,7 +2573,8 @@
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/o9hwOE1FeOelkNxfsGtTNrlWnyq.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-wire",
@@ -3393,7 +3418,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "girl-on-the-third-floor",
@@ -3451,7 +3477,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/jt6dTOtur23riqQYfahi7li4rWZ.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "i-will-find-you",
@@ -3833,7 +3860,8 @@
     "year": "2013",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/xhrxK6RvGwhuGUegOUnymEbVEbu.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "no-other-choice-2025",
@@ -3913,7 +3941,8 @@
     "year": "2015",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "start-up-2020",
@@ -4057,7 +4086,8 @@
     "year": "2001",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "borderline-2025",
@@ -4072,7 +4102,8 @@
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/hUrNKVrkMN7sdt0oAioopMcxyoq.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-girlfriend-2025",
@@ -4227,7 +4258,8 @@
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "wuthering-heights-2026",
@@ -4273,7 +4305,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/1K2cYaK42vcQkg1iITxF6xcbJrs.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "single-papa",
@@ -4430,7 +4463,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "the-hunger-games-catching-fire",
@@ -4741,7 +4775,8 @@
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/3gbZh1S735CLz7NwFRb7bycUWkP.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "blood-money-2017",
@@ -4772,7 +4807,8 @@
     "year": "1991",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "hachi-a-dogs-tale",
@@ -4879,7 +4915,8 @@
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/k0FUUaaHYEcNrcEnIbPcmO6LIIA.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "play-dead-2026",
@@ -5049,7 +5086,8 @@
     "year": "2009",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "fury-2014",
@@ -5065,7 +5103,8 @@
     "year": "2014",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "kaalakaandi",
@@ -5189,7 +5228,8 @@
     "year": "2011",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "in-the-grey-2026",
@@ -5266,7 +5306,8 @@
     "year": "2022",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/130H1gap9lFfiTF9iDrqNIkFvC9.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "this-is-how-you-die",
@@ -5310,7 +5351,8 @@
     "year": "2015",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/bTQ46fupPbjBfFBHuzfD3hxxL0Q.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "munich-2005",
@@ -5326,7 +5368,8 @@
     "year": "2005",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/iUekaw96QLInZpsNwRTlRKrZgwm.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "margin-call",
@@ -5341,7 +5384,8 @@
     "year": "2011",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/xNXYXJ3XNC9o5wxDF2ImZ9b2es.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "subedaar-2026",
@@ -5356,7 +5400,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/gKn63ZWEVK66OaC1svlI7g6r9ah.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-blacklist",
@@ -5387,7 +5432,8 @@
     "year": "2010",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/mpYHjyPX0DAxbsnWKmSK5jZ1s4T.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "you-2018",
@@ -5696,7 +5742,8 @@
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/tyqD4C2vVKrvP3FkFK0GS9IWbTo.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "hush-1998",
@@ -5711,7 +5758,8 @@
     "year": "1998",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/muUx7SqlYE9kb1W4xzK7AaJueeN.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "all-the-bright-places",
@@ -6069,7 +6117,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "midnight-sun",
@@ -6213,7 +6262,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "people-we-meet-on-vacation",
@@ -6278,7 +6328,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/mBIRSvt2ebgdztuX7F7GwR0iPM0.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "scream-7",
@@ -6294,7 +6345,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "the-secret-of-marrowbone",
@@ -6328,7 +6380,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "the-shadow-s-edge",
@@ -6425,7 +6478,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/Aj1Q7QPpt1kTrbNBRENPh0rwEot.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "walk-of-shame",
@@ -6440,7 +6494,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6TwsZf1tzY0ILHiGoUeS5uZNlwR.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "warm-bodies",
@@ -6539,7 +6594,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/7SPD3GfNFP7G9XdenG4GXNcsvHm.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "halt-and-catch-fire",
@@ -6740,7 +6796,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/9fIJ6Kwo0HZOnptogq1am2M9LjD.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "nocturne",
@@ -6906,7 +6963,8 @@
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/yNySAgpAnWmPpYinim9E0tUzJWG.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "spill",
@@ -7315,7 +7373,8 @@
     "year": "2000",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eqkBEMDk1316Yx5wVoabWY07JAi.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "insidious-out-of-the-further",
@@ -7565,7 +7624,8 @@
     "year": "2017",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/32dippiypDdaKv7XFEfUlQ7kPup.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "ode-to-joy",
@@ -7855,7 +7915,8 @@
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/qnLwCl7HPprx3OQCPXHIRZXOfPw.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-altruists",
@@ -7964,7 +8025,8 @@
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/m2zXTuNPkywdYLyWlVyJZW2QOJH.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "men-women-children",
@@ -8068,7 +8130,8 @@
     "year": "2004",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/yUSL24kpHc9Nls4Pohia4shgcIM.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "cross-2024",
@@ -8258,6 +8321,7 @@
     "year": "1992",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/1RUOf9MCf8PsKxrefcwFqb0JCKL.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   }
 ]

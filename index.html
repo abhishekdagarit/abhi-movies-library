@@ -1001,11 +1001,11 @@
         const terms = state.query.toLocaleLowerCase().split(',').map(term => term.trim()).filter(Boolean);
         return state.items.filter(item => {
           const matchesType = state.type === 'all' || item.type === state.type;
-          const matchesStatus = state.status === 'all' || item.status === state.status;
+          const matchesStatus = state.status === 'all' || (item.status === state.status && (state.status !== 'watched' || (item.hallOfFame !== true && item.liked !== true)));
           const matchesGenre = state.genre === 'all' || genresOf(item).includes(state.genre);
           const matchesOwned = state.owned === 'all' || (state.owned === 'yes') === (item.inCollection === true);
           const matchesHallOfFame = !state.hallOfFameOnly || item.hallOfFame === true;
-          const matchesLiked = !state.likedOnly || (item.status === 'watched' && item.hallOfFame !== true);
+          const matchesLiked = !state.likedOnly || (item.liked === true && item.hallOfFame !== true);
           const matchesMustWatch = !state.mustWatchOnly || item.mustWatch === true;
           const searchable = `${item.title} ${genresOf(item).join(' ')} ${item.year || ''} ${item.review || ''}`.toLocaleLowerCase();
           const matchesQuery = terms.every(term => searchable.includes(term));
