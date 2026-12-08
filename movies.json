@@ -175,20 +175,6 @@
     "review": ""
   },
   {
-    "id": "monday-mornings",
-    "title": "Monday Mornings",
-    "type": "series",
-    "genre": "Drama",
-    "genres": [
-      "Drama"
-    ],
-    "status": "to-watch",
-    "year": "2013",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/wwleMzF1coegmnieJiMvsOgYTQ9.jpg",
-    "review": ""
-  },
-  {
     "id": "vicky-cristina-barcelona",
     "title": "Vicky Cristina Barcelona",
     "type": "movie",
@@ -249,22 +235,6 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/iEmTwOkUaLziMQCUZii5wPQBIAO.jpg",
     "review": ""
-  },
-  {
-    "id": "the-words",
-    "title": "The Words",
-    "type": "movie",
-    "genre": "Drama",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "status": "to-watch",
-    "year": "2012",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/aJtPLZS7tlpiQl6pEr8H42K565x.jpg",
-    "review": "",
-    "inCollection": true
   },
   {
     "id": "we-live-in-time",
@@ -359,38 +329,6 @@
     "year": "2012",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/7IGdPaKujv0BjI0Zd0m0a4CzEjJ.jpg",
-    "review": ""
-  },
-  {
-    "id": "gone-with-the-wind",
-    "title": "Gone with the Wind",
-    "type": "movie",
-    "genre": "Drama",
-    "genres": [
-      "Drama",
-      "Romance",
-      "War"
-    ],
-    "status": "to-watch",
-    "year": "1939",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
-    "review": ""
-  },
-  {
-    "id": "the-sound-of-music",
-    "title": "The Sound of Music",
-    "type": "movie",
-    "genre": "Music",
-    "genres": [
-      "Music",
-      "Drama",
-      "Romance"
-    ],
-    "status": "to-watch",
-    "year": "1965",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/c6CrUZypAsBCaRWX0M3RVRDbhNS.jpg",
     "review": ""
   },
   {
@@ -812,21 +750,6 @@
     "mustWatch": true
   },
   {
-    "id": "speak-no-evil-2024",
-    "title": "Speak No Evil",
-    "type": "movie",
-    "genre": "Horror",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "status": "to-watch",
-    "year": "2024",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/dA4N6uWOnEMgbxXwFX7qX7adzs8.jpg",
-    "review": ""
-  },
-  {
     "id": "in-the-mood-for-love",
     "title": "In the Mood for Love",
     "type": "movie",
@@ -886,23 +809,6 @@
     "year": "2012",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/vF1ZuIkF9Z71VzVvG265xJUawb0.jpg",
-    "review": ""
-  },
-  {
-    "id": "the-princess-bride",
-    "title": "The Princess Bride",
-    "type": "movie",
-    "genre": "Adventure",
-    "genres": [
-      "Adventure",
-      "Fantasy",
-      "Comedy",
-      "Romance"
-    ],
-    "status": "to-watch",
-    "year": "1987",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
     "review": ""
   },
   {
@@ -1132,7 +1038,7 @@
       "Horror",
       "Mystery"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6dasJ58GGFcC62H9KuukAryltUp.jpg",
@@ -1196,12 +1102,11 @@
       "Horror",
       "Mystery"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
-    "review": "Liked it because of the first scene, the girl in the yellow dress",
-    "sceneLiked": true
+    "review": "Liked it because of the first scene, the girl in the yellow dress"
   },
   {
     "id": "perfect-days",
@@ -1374,22 +1279,6 @@
     "year": "1999",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wrs23eO0VEWwOQpXoOasMnlW9Y4.jpg",
-    "review": ""
-  },
-  {
-    "id": "ghost-town-2008",
-    "title": "Ghost Town",
-    "type": "movie",
-    "genre": "Comedy",
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Romance"
-    ],
-    "status": "to-watch",
-    "year": "2008",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/b8VS14DwpLlugTxVWSllYU0Gjn5.jpg",
     "review": ""
   },
   {
@@ -2714,11 +2603,12 @@
       "Drama",
       "Thriller"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2002",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/rxeDxo8FvZpLu6iplNpxdtAVnfu.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "presumed-innocent-2024",
@@ -2992,7 +2882,7 @@
       "Horror",
       "Thriller"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/tuj37DlqEqib8sTO4h3nHJeTAJ2.jpg",
@@ -3402,7 +3292,7 @@
       "Crime",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2018",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
@@ -3481,21 +3371,6 @@
     "year": "2014",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/4ptpmWBVD9HY9hMh8Cbs6SMiy7p.jpg",
-    "review": ""
-  },
-  {
-    "id": "my-cousin-vinny",
-    "title": "My Cousin Vinny",
-    "type": "movie",
-    "genre": "Comedy",
-    "genres": [
-      "Comedy",
-      "Crime"
-    ],
-    "status": "to-watch",
-    "year": "1992",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/iwSURa8nS2ujwrU3s1lfxxX7voH.jpg",
     "review": ""
   },
   {
@@ -3957,22 +3832,6 @@
     "review": ""
   },
   {
-    "id": "materialists",
-    "title": "Materialists",
-    "type": "movie",
-    "genre": "Romance",
-    "genres": [
-      "Romance",
-      "Comedy",
-      "Drama"
-    ],
-    "status": "to-watch",
-    "year": "2025",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/eDo0pNruy0Qgj6BdTyHIR4cxHY8.jpg",
-    "review": ""
-  },
-  {
     "id": "eden-lake",
     "title": "Eden Lake",
     "type": "movie",
@@ -4162,22 +4021,6 @@
     "review": ""
   },
   {
-    "id": "vikram-2022",
-    "title": "Vikram",
-    "type": "movie",
-    "genre": "Action",
-    "genres": [
-      "Action",
-      "Thriller",
-      "Crime"
-    ],
-    "status": "to-watch",
-    "year": "2022",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
-    "review": ""
-  },
-  {
     "id": "banshee",
     "hallOfFame": true,
     "title": "Banshee",
@@ -4204,11 +4047,12 @@
       "Crime",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/5koaZYQ0s63c7wlX6k75qS9QCpF.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "babygirl-2024",
@@ -4452,7 +4296,7 @@
     "genres": [
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/1K2cYaK42vcQkg1iITxF6xcbJrs.jpg",
@@ -4608,7 +4452,7 @@
       "Action",
       "Adventure"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2012",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
@@ -5058,7 +4902,7 @@
       "Thriller",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/k0FUUaaHYEcNrcEnIbPcmO6LIIA.jpg",
@@ -5658,7 +5502,7 @@
     "genres": [
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/edwYPQdZE998d748AdwWLsfy0rl.jpg",
@@ -5754,7 +5598,7 @@
       "Horror",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2005",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
@@ -5817,7 +5661,8 @@
     "year": "2020",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "the-exorcist-martyrs",
@@ -5893,8 +5738,7 @@
     "year": "1998",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/muUx7SqlYE9kb1W4xzK7AaJueeN.jpg",
-    "review": "",
-    "sceneLiked": true
+    "review": ""
   },
   {
     "id": "all-the-bright-places",
@@ -5996,38 +5840,6 @@
     "inCollection": true
   },
   {
-    "id": "dangerous-animals",
-    "title": "Dangerous Animals",
-    "type": "movie",
-    "genre": "Horror",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "status": "to-watch",
-    "year": "2025",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/9tk3Si960hg4E49eMt81dS7Qe9Z.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
-    "id": "demolition-man",
-    "title": "Demolition Man",
-    "type": "movie",
-    "genre": "Action",
-    "genres": [
-      "Action",
-      "Sci-Fi"
-    ],
-    "status": "to-watch",
-    "year": "1993",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/dq6AmlVFo92PRuoLCcIyFdoRuxf.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
     "id": "door-lock",
     "title": "Door Lock",
     "type": "movie",
@@ -6076,22 +5888,6 @@
     "poster": "https://image.tmdb.org/t/p/w500/eW39LaILpKGLthbnC4KgUJErslK.jpg",
     "review": "",
     "hallOfFame": true,
-    "inCollection": true
-  },
-  {
-    "id": "first-daughter",
-    "title": "First Daughter",
-    "type": "movie",
-    "genre": "Comedy",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "status": "to-watch",
-    "year": "2004",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/iUZ3hDMo8SGY2IoujCKwVt8ukm9.jpg",
-    "review": "",
     "inCollection": true
   },
   {
@@ -6167,23 +5963,6 @@
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/sheXBJxhOGNCb6zeDxPEIpfjztY.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
-    "id": "i-tonya",
-    "title": "I, Tonya",
-    "type": "movie",
-    "genre": "Biography",
-    "genres": [
-      "Biography",
-      "Drama",
-      "Sport"
-    ],
-    "status": "to-watch",
-    "year": "2017",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/6gNXwSHxaksR1PjVZRqNapmkgj3.jpg",
     "review": "",
     "inCollection": true
   },
@@ -6312,7 +6091,7 @@
       "Romance",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
@@ -6521,27 +6300,10 @@
       "Thriller",
       "Crime"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2015",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/mBIRSvt2ebgdztuX7F7GwR0iPM0.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
-    "id": "santosh",
-    "title": "Santosh",
-    "type": "movie",
-    "genre": "Crime",
-    "genres": [
-      "Crime",
-      "Thriller",
-      "Drama"
-    ],
-    "status": "to-watch",
-    "year": "2024",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/qkqRCBU4JmOlGdPTxFxlSPCPrfp.jpg",
     "review": "",
     "inCollection": true
   },
@@ -6700,7 +6462,7 @@
     "genres": [
       "Comedy"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2014",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6TwsZf1tzY0ILHiGoUeS5uZNlwR.jpg",
@@ -6873,23 +6635,6 @@
     "inCollection": true
   },
   {
-    "id": "memory-of-a-killer",
-    "title": "Memory of a Killer",
-    "type": "series",
-    "genre": "Crime",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "status": "to-watch",
-    "year": "2026",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/cRc12huivF0g42K7NOEhZODc9X6.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
     "id": "the-outsider",
     "title": "The Outsider",
     "type": "series",
@@ -6903,21 +6648,6 @@
     "year": "2020",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/9Bp7D4JxhsckRtZp733w2IacaQI.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
-    "id": "rooster",
-    "title": "Rooster",
-    "type": "series",
-    "genre": "Comedy",
-    "genres": [
-      "Comedy"
-    ],
-    "status": "to-watch",
-    "year": "2026",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/bJ1IfDyDCLLTVxcp59T3rVTsp8H.jpg",
     "review": "",
     "inCollection": true
   },
@@ -7015,7 +6745,7 @@
       "Drama",
       "Mystery"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ALlSU9du9iRiKIIoY1sREGNqQ5.jpg",
@@ -7040,21 +6770,6 @@
     "inCollection": true
   },
   {
-    "id": "the-young-pope",
-    "title": "The Young Pope",
-    "type": "series",
-    "genre": "Drama",
-    "genres": [
-      "Drama"
-    ],
-    "status": "to-watch",
-    "year": "2016",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/pH3u38DXGoeGUU86ZwJrFGBEPiQ.jpg",
-    "review": "",
-    "inCollection": true
-  },
-  {
     "id": "nocturne",
     "title": "Nocturne",
     "type": "series",
@@ -7064,11 +6779,12 @@
       "Thriller",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "remember-me",
@@ -7213,7 +6929,7 @@
       "War",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/yNySAgpAnWmPpYinim9E0tUzJWG.jpg",
@@ -7305,7 +7021,7 @@
     "status": "to-watch",
     "year": "2024",
     "rating": null,
-    "poster": "",
+    "poster": "https://image.tmdb.org/t/p/w500/wB5fVj1Se9TFt9q1CHAtoPiuMyZ.jpg",
     "review": ""
   },
   {
@@ -7318,7 +7034,7 @@
       "Drama",
       "Thriller"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/o1K7be85FAauSbVPzCQ0GjOXUqu.jpg",
@@ -7424,25 +7140,10 @@
       "Thriller",
       "Drama"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2025",
     "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg",
-    "review": ""
-  },
-  {
-    "id": "miracle-in-cell-no-7-2013",
-    "title": "Miracle in Cell No. 7",
-    "type": "movie",
-    "genre": "Drama",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ],
-    "status": "to-watch",
-    "year": "2013",
-    "rating": null,
-    "poster": "",
+    "poster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
     "review": ""
   },
   {
@@ -7471,7 +7172,7 @@
     "status": "to-watch",
     "year": "1966",
     "rating": null,
-    "poster": "",
+    "poster": "https://image.tmdb.org/t/p/w500/fXWxCRJwmw3NQYRpQHvwsrzaqfU.jpg",
     "review": ""
   },
   {
@@ -7531,7 +7232,7 @@
     "status": "to-watch",
     "year": "2004",
     "rating": null,
-    "poster": "",
+    "poster": "https://image.tmdb.org/t/p/w500/z70iQ61WqhxETAz8ar2oD8pkIM.jpg",
     "review": ""
   },
   {
@@ -7637,7 +7338,7 @@
       "Romance",
       "Fantasy"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2000",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eqkBEMDk1316Yx5wVoabWY07JAi.jpg",
@@ -7683,11 +7384,12 @@
       "Drama",
       "Mystery"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2011",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/3yiwAUNGn1rsPSVmFgVwPVJFtYf.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "ready-or-not",
@@ -7731,11 +7433,12 @@
       "Drama",
       "Mystery"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2009",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/2xpQxwsGYtdGDrmLvCosTZ0I54R.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "strays",
@@ -7761,11 +7464,12 @@
       "History",
       "Biography"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2023",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "life-as-we-know-it-2004",
@@ -7838,26 +7542,12 @@
       "Romance",
       "Comedy"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2001",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/4jS66Qmq2Ru5S2YzHVknGd4xJyT.jpg",
-    "review": ""
-  },
-  {
-    "id": "missing",
-    "title": "Missing",
-    "type": "movie",
-    "genre": "Thriller",
-    "genres": [
-      "Thriller",
-      "Mystery"
-    ],
-    "status": "to-watch",
-    "year": "2023",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/wEOUYSU5Uf8J7152PT6jdb5233Y.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "steal",
@@ -7871,7 +7561,7 @@
     "status": "to-watch",
     "year": "2026",
     "rating": null,
-    "poster": "",
+    "poster": "https://image.tmdb.org/t/p/w500/6KmlaPhsohh3Ki9XJUq0jiUYbf3.jpg",
     "review": ""
   },
   {
@@ -7898,7 +7588,7 @@
       "Horror",
       "Thriller"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2017",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/32dippiypDdaKv7XFEfUlQ7kPup.jpg",
@@ -8020,7 +7710,7 @@
       "Drama",
       "History"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2016",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg",
@@ -8188,7 +7878,7 @@
       "Thriller",
       "Horror"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/qnLwCl7HPprx3OQCPXHIRZXOfPw.jpg",
@@ -8581,5 +8271,20 @@
     "poster": "https://image.tmdb.org/t/p/w500/lL2it3WldYQOoDaQBDm5qTH0afJ.jpg",
     "review": "",
     "mustWatch": true
+  },
+  {
+    "id": "beta-1992",
+    "title": "Beta",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "status": "watched",
+    "year": "1992",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/1RUOf9MCf8PsKxrefcwFqb0JCKL.jpg",
+    "review": ""
   }
 ]
