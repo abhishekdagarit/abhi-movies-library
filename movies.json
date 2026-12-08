@@ -1295,7 +1295,7 @@
       "Romance",
       "Drama"
     ],
-    "status": "in-progress",
+    "status": "watched",
     "year": "2015",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/qBnkNKjbJV0E8GvEPidBS1nIRWD.jpg",
@@ -3016,7 +3016,6 @@
   },
   {
     "id": "code-of-silence-2025",
-    "hallOfFame": true,
     "title": "Code of Silence",
     "type": "series",
     "genre": "Crime",
@@ -3025,11 +3024,12 @@
       "Thriller",
       "Drama"
     ],
-    "status": "in-progress",
+    "status": "watched",
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6IR1HJeu301r01DbYLthuhXZ4j9.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "the-godfather-part-ii",
