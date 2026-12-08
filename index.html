@@ -99,6 +99,8 @@
     .poster-shade { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.56)); pointer-events: none; }
     .poster-badge { position: absolute; z-index: 1; top: 9px; left: 9px; max-width: calc(100% - 18px); padding: 5px 8px; border: 1px solid rgba(255,255,255,.15); border-radius: 100px; background: rgba(9,10,13,.66); color: rgba(255,255,255,.92); font-size: 8px; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; backdrop-filter: blur(10px); }
     .must-watch-heart { color: #2f80ed !important; }
+    .filter-button .red-heart { color: #e53946; }
+    .filter-button .blue-heart { color: #2f80ed; font-size: 13px; }
     .must-watch-heart.with-red { right: 28px !important; }
     .hall-of-fame-heart { position: absolute; z-index: 2; top: 8px; right: 8px; display: grid; width: 20px; height: 20px; place-items: center; color: #e53946; font-size: 13px; line-height: 1; text-shadow: 0 1px 4px rgba(0,0,0,.38); pointer-events: none; }
     .movie-card[data-status="watched"] .poster-badge { border-color: color-mix(in srgb, var(--accent) 40%, transparent); color: #fff; }
@@ -723,7 +725,11 @@
     @media (max-width: 560px) {
       .filters > .genre-select, .filters > .filter-group[aria-label="Filter by collection"] { grid-column: 1 / -1; }
       .filters > .filter-group[aria-label="Filter by collection"] { grid-row: 4; }
-      .filters > .filter-group[aria-label="Filter by Hall of Fame"] { grid-row: 5; }
+      .filters > .filter-group[aria-label="Filter by format"] { grid-column: 1; grid-row: 2; }
+      .filters > .genre-select { grid-column: 2; grid-row: 2; }
+      .filters > .filter-group[aria-label="Filter by watch status"] { grid-column: 1 / -1; grid-row: 3; }
+      .filters > .filter-group[aria-label="Filter by collection"] { grid-column: 1 / -1; grid-row: 4; }
+      .filters > .filter-group[aria-label="Filter by Hall of Fame"] { grid-column: 1 / -1; grid-row: 5; }
       .filters > .sort-select { grid-column: 1 / -1; grid-row: 6; }
     }
     /* Hall of Fame spotlight: a calm, softly blurred wall of posters behind the glass card. */
@@ -803,8 +809,9 @@
         <button class="filter-button" type="button" data-status="watched" aria-pressed="false">Watched</button>
       </div>
       <div class="filter-group" aria-label="Filter by Hall of Fame">
-        <button class="filter-button" id="hall-of-fame-filter" type="button" aria-pressed="false">♥ Hall of Fame</button>
+        <button class="filter-button" id="hall-of-fame-filter" type="button" aria-pressed="false"><span class="red-heart" aria-hidden="true">♥</span> Hall of Fame</button>
         <button class="filter-button" id="liked-filter" type="button" aria-pressed="false">I like these</button>
+        <button class="filter-button" id="must-watch-filter" type="button" aria-pressed="false" aria-label="Must watch" title="Must watch"><span class="blue-heart" aria-hidden="true">♥</span></button>
       </div>
     </section>
 
@@ -830,7 +837,7 @@
   <script>
     (() => {
       // Movie and series records live in movies.json for easy offline editing.
-      const state = { items: [], type: 'all', status: 'all', genre: 'all', owned: 'all', sort: 'oldest', query: '', hallOfFameOnly: false, likedOnly: false };
+      const state = { items: [], type: 'all', status: 'all', genre: 'all', owned: 'all', sort: 'oldest', query: '', hallOfFameOnly: false, likedOnly: false, mustWatchOnly: false };
       const statusLabels = { 'to-watch': 'To check out', 'in-progress': 'Yet to finish', watched: 'Watched' };
       const $ = (selector, root = document) => root.querySelector(selector);
       const grid = $('#movie-grid');
@@ -999,9 +1006,10 @@
           const matchesOwned = state.owned === 'all' || (state.owned === 'yes') === (item.inCollection === true);
           const matchesHallOfFame = !state.hallOfFameOnly || item.hallOfFame === true;
           const matchesLiked = !state.likedOnly || (item.status === 'watched' && item.hallOfFame !== true);
+          const matchesMustWatch = !state.mustWatchOnly || item.mustWatch === true;
           const searchable = `${item.title} ${genresOf(item).join(' ')} ${item.year || ''} ${item.review || ''}`.toLocaleLowerCase();
           const matchesQuery = terms.every(term => searchable.includes(term));
-          return matchesType && matchesStatus && matchesGenre && matchesOwned && matchesHallOfFame && matchesLiked && matchesQuery;
+          return matchesType && matchesStatus && matchesGenre && matchesOwned && matchesHallOfFame && matchesLiked && matchesMustWatch && matchesQuery;
         }).sort((a, b) => state.sort === 'newest' ? b._order - a._order : a._order - b._order);
       }
 
@@ -1091,7 +1099,7 @@
         const visibleItems = filteredItems();
         $('#top-count').textContent = `${state.items.length} ${state.items.length === 1 ? 'title' : 'titles'} in your library`;
         $('#results-count').textContent = `${visibleItems.length} ${visibleItems.length === 1 ? 'title' : 'titles'}`;
-        $('#collection-heading').textContent = state.type === 'movie' ? 'Your movies' : state.type === 'series' ? 'Your series' : state.likedOnly ? 'I like these' : state.hallOfFameOnly ? 'Hall of Fame' : state.status !== 'all' ? statusLabels[state.status] : state.owned === 'yes' ? 'In your collection' : state.owned === 'no' ? 'Not in your collection' : state.genre !== 'all' ? state.genre : 'Your collection';
+        $('#collection-heading').textContent = state.type === 'movie' ? 'Your movies' : state.type === 'series' ? 'Your series' : state.mustWatchOnly ? 'Must watch' : state.likedOnly ? 'I like these' : state.hallOfFameOnly ? 'Hall of Fame' : state.status !== 'all' ? statusLabels[state.status] : state.owned === 'yes' ? 'In your collection' : state.owned === 'no' ? 'Not in your collection' : state.genre !== 'all' ? state.genre : 'Your collection';
         grid.replaceChildren();
 
         if (!visibleItems.length) {
@@ -1238,18 +1246,28 @@
       }));
       $('#hall-of-fame-filter').addEventListener('click', event => {
         state.hallOfFameOnly = !state.hallOfFameOnly;
-        if (state.hallOfFameOnly) { state.likedOnly = false; }
+        if (state.hallOfFameOnly) { state.likedOnly = false; state.mustWatchOnly = false; }
         event.currentTarget.setAttribute('aria-pressed', String(state.hallOfFameOnly));
         $('#liked-filter').setAttribute('aria-pressed', String(state.likedOnly));
         render();
       });
       $('#liked-filter').addEventListener('click', event => {
         state.likedOnly = !state.likedOnly;
-        if (state.likedOnly) { state.hallOfFameOnly = false; }
+        if (state.likedOnly) { state.hallOfFameOnly = false; state.mustWatchOnly = false; }
         event.currentTarget.setAttribute('aria-pressed', String(state.likedOnly));
         $('#hall-of-fame-filter').setAttribute('aria-pressed', String(state.hallOfFameOnly));
         render();
       });
+      $('#must-watch-filter').addEventListener('click', () => {
+        state.mustWatchOnly = !state.mustWatchOnly;
+        if (state.mustWatchOnly) { state.hallOfFameOnly = false; state.likedOnly = false; }
+        render();
+      });
+      ['hall-of-fame-filter', 'liked-filter', 'must-watch-filter'].forEach(id => $('#' + id).addEventListener('click', () => {
+        $('#hall-of-fame-filter').setAttribute('aria-pressed', String(state.hallOfFameOnly));
+        $('#liked-filter').setAttribute('aria-pressed', String(state.likedOnly));
+        $('#must-watch-filter').setAttribute('aria-pressed', String(state.mustWatchOnly));
+      }));
       $('#genre-filter').addEventListener('change', event => { state.genre = event.target.value; render(); });
       $('#sort-order').addEventListener('change', event => { state.sort = event.target.value; render(); });
       document.querySelectorAll('[data-owned]').forEach(button => button.addEventListener('click', () => {
