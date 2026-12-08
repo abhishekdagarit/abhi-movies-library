@@ -202,7 +202,8 @@
     "year": "2008",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ekAIg0GSbbHTH7y1GPgWj0brLTW.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "limitless",
@@ -595,7 +596,8 @@
     "year": "2007",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "the-jester",
@@ -806,7 +808,8 @@
     "year": "1991",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/zSOh7hriX4mQNVxhCz1yVY4aykn.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "speak-no-evil-2024",
@@ -959,7 +962,8 @@
     "year": "2018",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ioj2FMnMgD0eHgYfd31HtWOtBWU.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "ramayana-the-legend-of-prince-rama",
@@ -4375,7 +4379,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/hbsXYxMLJbMFgaCZ1deFpGiMUI1.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "carolina-caroline",
@@ -4557,10 +4562,11 @@
       "Mystery"
     ],
     "status": "to-watch",
-    "year": "",
+    "year": "TBA",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/8uNgvmNUQeuHDMRbfin2qyaExWd.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "life-like-2019",
@@ -5704,7 +5710,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "mustWatch": true
   },
   {
     "id": "eternally-yours-2026",
@@ -8461,7 +8468,8 @@
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/cWApyVKSEQkpLDxBpU5XrfCoUB1.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "eternal-sunshine-of-the-spotless-mind",
@@ -8477,7 +8485,8 @@
     "year": "2004",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "hu-tu-tu",
@@ -8570,6 +8579,7 @@
     "year": "2021",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/lL2it3WldYQOoDaQBDm5qTH0afJ.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   }
 ]
