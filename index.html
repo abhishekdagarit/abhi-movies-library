@@ -806,7 +806,6 @@
         <button class="filter-button" type="button" data-status="all" aria-pressed="true">All</button>
         <button class="filter-button" type="button" data-status="to-watch" aria-pressed="false">To check out</button>
         <button class="filter-button" type="button" data-status="in-progress" aria-pressed="false">Yet to finish</button>
-        <button class="filter-button" type="button" data-status="watched" aria-pressed="false">Watched</button>
       </div>
       <div class="filter-group" aria-label="Filter by Hall of Fame">
         <button class="filter-button" id="hall-of-fame-filter" type="button" aria-pressed="false"><span class="red-heart" aria-hidden="true">♥</span> Hall of Fame</button>
@@ -838,7 +837,12 @@
     (() => {
       // Movie and series records live in movies.json for easy offline editing.
       const state = { items: [], type: 'all', status: 'all', genre: 'all', owned: 'all', sort: 'oldest', query: '', hallOfFameOnly: false, likedOnly: false, mustWatchOnly: false };
-      const statusLabels = { 'to-watch': 'To check out', 'in-progress': 'Yet to finish', watched: 'Watched' };
+      const statusLabels = { 'to-watch': 'To check out', 'in-progress': 'Yet to finish', watched: 'Seen' };
+      function badgeLabel(item) {
+        if (item.status === 'watched' && item.hallOfFame === true) return 'Hall of Fame';
+        if (item.status === 'watched' && item.liked === true) return 'I like these';
+        return statusLabels[item.status];
+      }
       const $ = (selector, root = document) => root.querySelector(selector);
       const grid = $('#movie-grid');
       const detailModal = $('#detail-modal');
@@ -1127,7 +1131,7 @@
           card.setAttribute('role', 'button');
           card.setAttribute('aria-label', `View ${item.title} details`);
           const poster = makePoster(item.title, item.poster, '', item.hallOfFame === true, item.mustWatch === true);
-          poster.querySelector('.poster-badge').textContent = statusLabels[item.status];
+          poster.querySelector('.poster-badge').textContent = badgeLabel(item);
           const meta = document.createElement('div');
           meta.className = 'card-meta';
           const text = document.createElement('div');
@@ -1179,7 +1183,7 @@
         const layout = document.createElement('div');
         layout.className = 'detail-layout';
         const poster = makePoster(item.title, item.poster, 'detail-poster', item.hallOfFame === true, item.mustWatch === true);
-        poster.querySelector('.poster-badge').textContent = statusLabels[item.status];
+        poster.querySelector('.poster-badge').textContent = badgeLabel(item);
         const info = document.createElement('div');
         info.className = 'detail-info';
         const chips = document.createElement('div');

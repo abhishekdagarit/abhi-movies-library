@@ -7795,7 +7795,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "chithha",
@@ -7927,7 +7928,7 @@
       "Drama",
       "Biography"
     ],
-    "status": "to-watch",
+    "status": "in-progress",
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/foTyGlJ1jJh8QID5KwjsMytsJTV.jpg",
@@ -8243,7 +8244,8 @@
     "year": "2017",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "1899",
@@ -8259,7 +8261,8 @@
     "year": "2022",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "sonnental",
@@ -8275,7 +8278,8 @@
     "year": "2027",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wdPen9M2occDsszYtPUa9b6UMuZ.jpg",
-    "review": ""
+    "review": "",
+    "mustWatch": true
   },
   {
     "id": "bridged",
@@ -8307,21 +8311,5 @@
     "poster": "https://image.tmdb.org/t/p/w500/lL2it3WldYQOoDaQBDm5qTH0afJ.jpg",
     "review": "",
     "mustWatch": true
-  },
-  {
-    "id": "beta-1992",
-    "title": "Beta",
-    "type": "movie",
-    "genre": "Drama",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "status": "watched",
-    "year": "1992",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/1RUOf9MCf8PsKxrefcwFqb0JCKL.jpg",
-    "review": "",
-    "liked": true
   }
 ]
