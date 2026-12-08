@@ -58,7 +58,7 @@
       "Drama",
       "Thriller"
     ],
-    "status": "watched",
+    "status": "in-progress",
     "year": "2008",
     "rating": 5,
     "poster": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
@@ -145,7 +145,6 @@
   },
   {
     "id": "no-reservations",
-    "hallOfFame": true,
     "title": "No Reservations",
     "type": "movie",
     "genre": "Romance",
@@ -190,37 +189,6 @@
     "poster": "https://image.tmdb.org/t/p/w500/ekAIg0GSbbHTH7y1GPgWj0brLTW.jpg",
     "review": "",
     "mustWatch": true
-  },
-  {
-    "id": "limitless",
-    "title": "Limitless",
-    "type": "movie",
-    "genre": "Sci-Fi",
-    "genres": [
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "status": "watched",
-    "year": "2011",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/r8anWUCVK7MZEolcfPrM9eFkRO4.jpg",
-    "review": ""
-  },
-  {
-    "id": "dumb-money",
-    "title": "Dumb Money",
-    "type": "movie",
-    "genre": "Comedy",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Biography"
-    ],
-    "status": "watched",
-    "year": "2023",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/e9u7luSxFKOZgPTB9XHFnPArGdP.jpg",
-    "review": ""
   },
   {
     "id": "office-space",
@@ -594,7 +562,8 @@
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ylYdXu0SM79Qs7vOz6q7mBxanVD.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "when-harry-met-sally",
@@ -609,7 +578,8 @@
     "year": "1989",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "scent-of-a-woman",
@@ -623,7 +593,8 @@
     "year": "1992",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/4adI7IaveWb7EidYXfLb3MK3CgO.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "rush-2013",
@@ -670,7 +641,8 @@
     "year": "2012",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/pX7fn4EZrg2YFlV4GNMIfHDOQZ6.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "before-sunrise",
@@ -932,7 +904,8 @@
     "year": "2017",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/7YB2YrMwIm1g8FyZtlvmVDfRnAT.jpg",
-    "review": ""
+    "review": "",
+    "hallOfFame": true
   },
   {
     "id": "deep-water-2022",
