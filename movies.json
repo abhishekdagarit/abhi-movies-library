@@ -8311,5 +8311,23 @@
     "poster": "https://image.tmdb.org/t/p/w500/lL2it3WldYQOoDaQBDm5qTH0afJ.jpg",
     "review": "",
     "mustWatch": true
+  },
+  {
+    "id": "apurva",
+    "title": "Apurva",
+    "type": "movie",
+    "genre": "Thriller",
+    "genres": [
+      "Thriller",
+      "Action",
+      "Crime"
+    ],
+    "status": "watched",
+    "year": "2023",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/wpOTqABDilffZJttzW905FRIfNx.jpg",
+    "review": "",
+    "liked": true,
+    "mustWatch": true
   }
 ]
