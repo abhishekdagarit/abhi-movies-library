@@ -8329,5 +8329,21 @@
     "review": "",
     "liked": true,
     "mustWatch": true
+  },
+  {
+    "id": "drishti-1990",
+    "title": "Drishti",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "status": "to-watch",
+    "year": "1990",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/o2FbcTn1rFNfrJqGPWFaWRgbIen.jpg",
+    "review": "",
+    "mustWatch": true
   }
 ]
