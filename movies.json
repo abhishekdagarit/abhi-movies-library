@@ -8390,5 +8390,22 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/cVzvJsn2TUEXxRszs2IVFF36hSA.jpg",
     "review": "Based on the book White Nights by Fyodor Dostoevsky."
+  },
+  {
+    "id": "criminal-minds",
+    "title": "Criminal Minds",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "status": "watched",
+    "year": "2005",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
+    "review": "",
+    "liked": true
   }
 ]
