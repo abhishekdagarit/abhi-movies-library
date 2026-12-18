@@ -8327,8 +8327,7 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wpOTqABDilffZJttzW905FRIfNx.jpg",
     "review": "",
-    "liked": true,
-    "mustWatch": true
+    "liked": true
   },
   {
     "id": "drishti-1990",
@@ -8360,7 +8359,6 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg",
     "review": "",
-    "liked": true,
-    "mustWatch": true
+    "liked": true
   }
 ]
