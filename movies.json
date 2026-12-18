@@ -8345,5 +8345,21 @@
     "poster": "https://image.tmdb.org/t/p/w500/o2FbcTn1rFNfrJqGPWFaWRgbIen.jpg",
     "review": "",
     "mustWatch": true
+  },
+  {
+    "id": "12th-fail",
+    "title": "12th Fail",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
+    "status": "watched",
+    "year": "2023",
+    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg",
+    "review": "",
+    "liked": true
   }
 ]
