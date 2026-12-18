@@ -8360,6 +8360,7 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg",
     "review": "",
-    "liked": true
+    "liked": true,
+    "mustWatch": true
   }
 ]
