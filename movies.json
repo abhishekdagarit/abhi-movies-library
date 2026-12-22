@@ -770,7 +770,7 @@
       "Drama",
       "Comedy"
     ],
-    "status": "in-progress",
+    "status": "watched",
     "year": "2004",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/b0bXUCfpcsgQ6EVVmucU2G76ixT.jpg",
@@ -1552,7 +1552,6 @@
   },
   {
     "id": "true-detective",
-    "hallOfFame": true,
     "title": "True Detective",
     "type": "series",
     "genre": "Crime",
@@ -1994,7 +1993,6 @@
   },
   {
     "id": "peaky-blinders",
-    "hallOfFame": true,
     "title": "Peaky Blinders",
     "type": "series",
     "genre": "Crime",
