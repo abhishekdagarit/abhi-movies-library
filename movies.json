@@ -2599,7 +2599,7 @@
       "Drama",
       "Thriller"
     ],
-    "status": "in-progress",
+    "status": "watched",
     "year": "2002",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/rxeDxo8FvZpLu6iplNpxdtAVnfu.jpg",
@@ -6027,7 +6027,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2001",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
@@ -6044,7 +6044,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2003",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
@@ -6061,7 +6061,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2002",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
