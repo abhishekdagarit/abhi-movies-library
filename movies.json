@@ -3753,12 +3753,13 @@
     "genres": [
       "Drama"
     ],
-    "status": "in-progress",
+    "status": "watched",
     "year": "2025",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "liked": true
   },
   {
     "id": "last-shift-2014",
