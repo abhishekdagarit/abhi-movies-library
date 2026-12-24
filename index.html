@@ -793,9 +793,10 @@
       <select id="genre-filter" class="genre-select" aria-label="Filter by genre">
         <option value="all">All genres</option>
       </select>
-      <select id="sort-order" class="genre-select sort-select" aria-label="Sort by order added">
+      <select id="sort-order" class="genre-select sort-select" aria-label="Sort">
         <option value="oldest">Oldest added first</option>
         <option value="newest">Newest added first</option>
+        <option value="shuffle">Shuffle</option>
       </select>
       <div class="filter-group" aria-label="Filter by collection">
         <button class="filter-button" type="button" data-owned="all" aria-pressed="true">All</button>
@@ -901,6 +902,7 @@
           ).map((item, index) => ({
             ...item,
             _order: index,
+            _rand: Math.random(),
             status: ['watched', 'to-watch', 'in-progress'].includes(statusOverrides[item.id]) ? statusOverrides[item.id] : item.status
           }));
           spotlightItems = pickHallOfFame();
@@ -1014,7 +1016,7 @@
           const searchable = `${item.title} ${genresOf(item).join(' ')} ${item.year || ''} ${item.review || ''}`.toLocaleLowerCase();
           const matchesQuery = terms.every(term => searchable.includes(term));
           return matchesType && matchesStatus && matchesGenre && matchesOwned && matchesHallOfFame && matchesLiked && matchesMustWatch && matchesQuery;
-        }).sort((a, b) => state.sort === 'newest' ? b._order - a._order : a._order - b._order);
+        }).sort((a, b) => ((b.pinned === true) - (a.pinned === true)) || (state.sort === 'shuffle' ? a._rand - b._rand : state.sort === 'newest' ? b._order - a._order : a._order - b._order));
       }
 
       function pickHallOfFame() {
@@ -1131,7 +1133,7 @@
           card.setAttribute('role', 'button');
           card.setAttribute('aria-label', `View ${item.title} details`);
           const poster = makePoster(item.title, item.poster, '', item.hallOfFame === true, item.mustWatch === true);
-          poster.querySelector('.poster-badge').textContent = badgeLabel(item);
+          poster.querySelector('.poster-badge').textContent = (item.pinned === true ? '📌 ' : '') + badgeLabel(item);
           const meta = document.createElement('div');
           meta.className = 'card-meta';
           const text = document.createElement('div');
@@ -1183,7 +1185,7 @@
         const layout = document.createElement('div');
         layout.className = 'detail-layout';
         const poster = makePoster(item.title, item.poster, 'detail-poster', item.hallOfFame === true, item.mustWatch === true);
-        poster.querySelector('.poster-badge').textContent = badgeLabel(item);
+        poster.querySelector('.poster-badge').textContent = (item.pinned === true ? '📌 ' : '') + badgeLabel(item);
         const info = document.createElement('div');
         info.className = 'detail-info';
         const chips = document.createElement('div');
@@ -1273,7 +1275,7 @@
         $('#must-watch-filter').setAttribute('aria-pressed', String(state.mustWatchOnly));
       }));
       $('#genre-filter').addEventListener('change', event => { state.genre = event.target.value; render(); });
-      $('#sort-order').addEventListener('change', event => { state.sort = event.target.value; render(); });
+      $('#sort-order').addEventListener('change', event => { state.sort = event.target.value; if (state.sort === 'shuffle') state.items.forEach(item => { item._rand = Math.random(); }); render(); });
       document.querySelectorAll('[data-owned]').forEach(button => button.addEventListener('click', () => {
         state.owned = button.dataset.owned;
         document.querySelectorAll('[data-owned]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));

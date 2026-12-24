@@ -3156,22 +3156,6 @@
     "review": ""
   },
   {
-    "id": "the-girl-on-the-train-2016",
-    "title": "The Girl on the Train",
-    "type": "movie",
-    "genre": "Thriller",
-    "genres": [
-      "Thriller",
-      "Mystery",
-      "Crime"
-    ],
-    "status": "to-watch",
-    "year": "2016",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/AhTO2QWG0tug7yDoh0XoaMhPt3J.jpg",
-    "review": ""
-  },
-  {
     "id": "the-night-manager-2016",
     "title": "The Night Manager",
     "type": "series",
@@ -3661,7 +3645,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "manorama-six-feet-under",
@@ -3708,7 +3693,8 @@
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/k5RWPaNjgRcNvGoawYaQHQwyctI.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "viduthalai-part-2",
@@ -3740,7 +3726,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "the-pitt",
@@ -3843,7 +3830,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/tOg6ElTe1mJwaCFN0172U4oso22.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "pinned": true
   },
   {
     "id": "raanjhanaa",
@@ -4558,7 +4546,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/eXjk4W4robXs7l1YXwaXMv4f2qb.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "hey-sinamika",
@@ -5020,7 +5009,8 @@
     "year": "2022",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "yahaan",
@@ -5117,7 +5107,8 @@
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "aindham-vedham",
@@ -5194,7 +5185,8 @@
     "year": "2018",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "homeland",
@@ -5273,7 +5265,8 @@
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/6eJf4h9XcvqK64vbx27EFlLVURm.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "a-man-called-otto",
@@ -5508,7 +5501,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/edwYPQdZE998d748AdwWLsfy0rl.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "pinned": true
   },
   {
     "id": "wandavision",
@@ -6761,7 +6755,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/ALlSU9du9iRiKIIoY1sREGNqQ5.jpg",
     "review": "",
-    "inCollection": true
+    "inCollection": true,
+    "pinned": true
   },
   {
     "id": "the-x-files",
@@ -6796,7 +6791,8 @@
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "review": "",
-    "mustWatch": true
+    "mustWatch": true,
+    "pinned": true
   },
   {
     "id": "remember-me",
@@ -7035,22 +7031,6 @@
     "year": "2024",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/wB5fVj1Se9TFt9q1CHAtoPiuMyZ.jpg",
-    "review": ""
-  },
-  {
-    "id": "the-assessment",
-    "title": "The Assessment",
-    "type": "movie",
-    "genre": "Sci-Fi",
-    "genres": [
-      "Sci-Fi",
-      "Drama",
-      "Thriller"
-    ],
-    "status": "in-progress",
-    "year": "2024",
-    "rating": null,
-    "poster": "https://image.tmdb.org/t/p/w500/o1K7be85FAauSbVPzCQ0GjOXUqu.jpg",
     "review": ""
   },
   {
@@ -7415,11 +7395,12 @@
       "Comedy",
       "Thriller"
     ],
-    "status": "to-watch",
+    "status": "watched",
     "year": "2019",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/oJD9KQFoObZmxAS1je56SIFVNJt.jpg",
-    "review": ""
+    "review": "",
+    "liked": true
   },
   {
     "id": "river",
@@ -7914,7 +7895,8 @@
     "year": "2026",
     "rating": null,
     "poster": "https://image.tmdb.org/t/p/w500/foTyGlJ1jJh8QID5KwjsMytsJTV.jpg",
-    "review": ""
+    "review": "",
+    "pinned": true
   },
   {
     "id": "from",
@@ -8389,5 +8371,119 @@
     "poster": "https://image.tmdb.org/t/p/w500/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
     "review": "",
     "liked": true
+  },
+  {
+    "id": "hanuman-ansh",
+    "title": "Hanuman Ansh",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
+    "status": "watched",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+    "hallOfFame": true,
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "pagan-peak",
+    "title": "Pagan Peak",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2019",
+    "poster": "https://image.tmdb.org/t/p/w500/e7BTJk4vAYqiTPiLt4rI2RhM7EA.jpg",
+    "pinned": true,
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "3-body-problem",
+    "title": "3 Body Problem",
+    "type": "series",
+    "genre": "Sci-Fi",
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Mystery"
+    ],
+    "status": "to-watch",
+    "year": "2024",
+    "poster": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "happy-valley",
+    "title": "Happy Valley",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "to-watch",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w500/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+    "pinned": true,
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "all-of-a-sudden-2026",
+    "title": "All of a Sudden",
+    "type": "movie",
+    "genre": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "status": "to-watch",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
+    "pinned": true,
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "12-12-12",
+    "title": "12 12 12",
+    "type": "series",
+    "genre": "Crime",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Action"
+    ],
+    "status": "to-watch",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+    "rating": null,
+    "review": ""
+  },
+  {
+    "id": "wife-and-dog",
+    "title": "Wife & Dog",
+    "type": "movie",
+    "genre": "Thriller",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "status": "to-watch",
+    "year": "2027",
+    "poster": "https://image.tmdb.org/t/p/w500/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+    "pinned": true,
+    "rating": null,
+    "review": ""
   }
 ]
